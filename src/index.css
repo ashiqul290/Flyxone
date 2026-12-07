@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #071B3A;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #1F3050;
+  --color-on-primary-container: #D7E2FF;
+
+  --color-secondary: #1769E0;
+  --color-on-secondary: #FFFFFF;
+  --color-secondary-container: #D9E2FF;
+  --color-on-secondary-container: #001A43;
+
+  --color-accent: #D5AD62;
+  --color-on-accent: #071B3A;
+  --color-accent-container: #FFEFD7;
+  --color-on-accent-container: #271900;
+
+  --color-surface: #FFFFFF;
+  --color-on-surface: #172B4D;
+  --color-surface-container-low: #F4F7FC;
+  --color-surface-container: #EDF0FF;
+  --color-surface-container-high: #D7E2FF;
+  --color-on-surface-variant: #44474E;
+
+  --color-outline: #75777F;
+  --color-outline-variant: #C5C6CF;
+
+  --color-error: #BA1A1A;
+  --color-on-error: #FFFFFF;
+  --color-error-container: #FFDAD5;
+  --color-on-error-container: #410002;
+
+  --color-success: #0F6B48;
+  --color-on-success: #FFFFFF;
+  --color-success-container: #D1FADF;
+  --color-on-success-container: #053321;
+
+  --font-display: "Manrope", sans-serif;
+  --font-headline: "Manrope", sans-serif;
+  --font-title: "Instrument Sans", sans-serif;
+  --font-body: "Instrument Sans", sans-serif;
+  --font-label: "Instrument Sans", sans-serif;
+  --font-mono: "Fragment Mono", monospace;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-surface);
+    color: var(--color-on-surface);
+    font-family: var(--font-body);
+  }
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

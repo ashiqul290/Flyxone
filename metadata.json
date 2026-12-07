@@ -1,0 +1,6 @@
+{
+  "name": "Flyxone",
+  "description": "International travel, visa consultancy, immigration assistance, Umrah packages, air ticketing, and Russian & Japanese language training.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
